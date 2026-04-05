@@ -1,6 +1,6 @@
 [project]
 name = "wolof-numbers"
-version = "0.1.0"
+version = "0.2.0"
 description = "Wolof numeral and currency phrase parser (range 1 to 1,000,000,000)"
 readme = "README.md"
 license = {text = "MIT"}
