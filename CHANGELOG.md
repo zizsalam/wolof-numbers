@@ -5,7 +5,14 @@ All notable changes to `wolof-numbers` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This project adheres to semantic versioning per the stability note in README.md.
 
-## [0.2.0] - 2026-04-05
+## [0.2.1] - 2026-04-05
+
+### Fixed
+- Build: remove redundant `force-include` in `pyproject.toml` that caused
+  duplicate ZIP entries for `data/*.yaml` files, rejected by PyPI. v0.2.0
+  tag was created but never published — use 0.2.1.
+
+## [0.2.0] - 2026-04-05 (not published)
 
 ### Added
 - Canonical coverage port from Guérin (2021), *Système de numération en wolof*
