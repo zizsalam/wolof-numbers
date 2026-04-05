@@ -12,7 +12,6 @@ xaalis currency alias, dialectal variants (yaar/yett per Kobès 1869).
 from __future__ import annotations
 
 import pytest
-
 from wolof_numbers import UnsupportedNumeralForm, parse_currency_amount, parse_number
 
 from tests.conftest import load_fixtures

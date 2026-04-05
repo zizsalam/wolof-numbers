@@ -14,14 +14,15 @@ benn:
   - niar
   - nyaar
   - ñar
-  - naar
   - naare
+  - yaar     # dialectal (Kobès 1869)
 
 ñett:
   - nett
   - nyett
   - njett
   - net
+  - yett     # dialectal (Kobès 1869)
 
 ñeent:
   - neent
@@ -93,6 +94,20 @@ junni:
   - jouni
   - jünni
   - mille
+
+# Special tens (Guérin 2021 §2.2)
+fanweer:
+  - fanwer     # variant spelling without double-e
+
+nit: []        # canonical form only; no documented variants
+
+# Millions (naturalized per Guérin 2021)
+milyoŋ:
+  - milyon    # common alternative orthography (variant, not French loanword rejection)
+
+tamndareet: [] # archaic Wolof; no documented variants
+alfunni:
+  - alfun     # shortened form
 
 # Connector
 ak:

@@ -1,4 +1,8 @@
 # Canonical Wolof cardinal lexicon — source: jangawolof.org + Guérin 2021
+# Guérin, M. (2021). Système de numération en wolof: description et
+# comparaison avec les autres langues atlantiques. Faits de Langues, 51(2),
+# 121-144. https://shs.hal.science/halshs-03207241v1/document
+
 ones:
   benn: 1
   ñaar: 2
@@ -9,8 +13,25 @@ ones:
   juróom-ñaar: 7
   juróom-ñett: 8
   juróom-ñeent: 9
+
 multipliers:
   fukk: 10
   téeméer: 100
   junni: 1000
+
+# Special named tens — Guérin 2021 §2.2
+# nit=20 (archaic, means "individu"); fanweer=30 (dominant, means "jour-lune")
+special_tens:
+  nit: 20
+  fanweer: 30
+
+# Millions — fully naturalized loanwords per Guérin 2021
+# milyoŋ/milyon from French; alfunni/alfun from Arabic alf×junni; tamndareet archaic Wolof
+millions:
+  milyoŋ: 1000000
+  milyon: 1000000
+  tamndareet: 1000000
+  alfunni: 1000000
+  alfun: 1000000
+
 connector: ak  # "and" — additive connector between magnitude tiers

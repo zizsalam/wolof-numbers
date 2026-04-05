@@ -6,3 +6,4 @@ XOF:
   - xof
   - franc
   - francs
+  - xaalis    # generic "money/cash" — treated as XOF in WAEMU/Senegal context (Guérin §2.6)

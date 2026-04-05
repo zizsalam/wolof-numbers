@@ -28,6 +28,15 @@ class AmountResult(BaseModel):
     raw_input: str
 
 
+class ScannerHit(BaseModel):
+    """A numeral span found by extract_amounts() within a larger transcript."""
+
+    start_char: int
+    end_char: int
+    matched_text: str
+    result: ParseResult
+
+
 class AmbiguityError(Exception):
     """Raised by parse_strict when input has multiple valid interpretations."""
 

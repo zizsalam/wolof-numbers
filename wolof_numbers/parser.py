@@ -1,4 +1,15 @@
-"""Recursive-descent Wolof cardinal numeral parser."""
+"""Recursive-descent Wolof cardinal numeral parser.
+
+Based on: Guérin, M. (2021). Système de numération en wolof: description et
+comparaison avec les autres langues atlantiques. Faits de Langues, 51(2),
+121-144. https://shs.hal.science/halshs-03207241v1/document
+
+Key coverage added in v0.2.0 (plan 02-06):
+- Special tens: fanweer (30, "jour-lune"), nit (20, archaic)
+- Millions: milyoŋ/milyon/tamndareet/alfunni/alfun → 1,000,000
+- Genitive construction: X-i téeméer / X-i junni (Guérin §2.2)
+- Dialectal variants: yaar/yett (Kobès 1869) handled via aliases
+"""
 
 from __future__ import annotations
 
@@ -20,15 +31,31 @@ _DATA_DIR = Path(__file__).parent / "data"
 _lex = yaml.safe_load((_DATA_DIR / "lexicon.yaml").read_text(encoding="utf-8"))
 ONES: dict[str, int] = dict(_lex["ones"])  # canonical: int
 MULTIPLIERS: dict[str, int] = dict(_lex["multipliers"])  # fukk/téeméer/junni
+SPECIAL_TENS: dict[str, int] = dict(_lex.get("special_tens", {}))  # nit/fanweer
+MILLIONS: dict[str, int] = dict(_lex.get("millions", {}))  # milyoŋ/milyon/alfunni/...
 CONNECTOR: str = _lex["connector"]  # "ak"
 
-# Known Arabic loanwords rejected in v0.1.0
+# Known Arabic loanwords rejected in v0.1.0 — only bare alfu/alfii remain.
+# milyoŋ, milyon, alfunni, alfun ARE naturalized Wolof per Guérin 2021.
 LOANWORDS = {"alfu", "alfii"}
 
 # Ordinal suffix detection: -éél, -eel, -réél
 _ORDINAL_RE = re.compile(r".+(réél|éél|eel)$", re.IGNORECASE)
 # Fraction particle: "ci" between numbers ("genn ci ñaar" = 1/2)
 _FRACTION_RE = re.compile(r"\bci\b", re.IGNORECASE)
+
+# Genitive construction pattern: (multiplier)[-]i (téeméer|junni)
+# Handles both fused (ñaari téeméer) and hyphenated (ñaar-i téeméer / juróom-benn-i junni)
+# Pattern applied BEFORE tokenization on the normalized string.
+_GENITIVE_RE = re.compile(
+    r"^([\w]+(?:[-\s][\w]+)*?)-?i\s+(téeméer|teemeer|temeer|témeer|junni|junne|juni)$",
+    re.IGNORECASE,
+)
+
+# All magnitude-multiplier tokens: keys in MULTIPLIERS union MILLIONS
+_ALL_MULTIPLIER_VALUES: frozenset[int] = frozenset(MULTIPLIERS.values()) | frozenset(
+    MILLIONS.values()
+)
 
 
 def _tokenize(text: str) -> list[str]:
@@ -38,11 +65,15 @@ def _tokenize(text: str) -> list[str]:
 
 
 def _lookup_atomic(token: str) -> int | None:
-    """Look up a single token in ONES or MULTIPLIERS."""
+    """Look up a single token in ONES, MULTIPLIERS, SPECIAL_TENS, or MILLIONS."""
     if token in ONES:
         return ONES[token]
     if token in MULTIPLIERS:
         return MULTIPLIERS[token]
+    if token in SPECIAL_TENS:
+        return SPECIAL_TENS[token]
+    if token in MILLIONS:
+        return MILLIONS[token]
     return None
 
 
@@ -74,6 +105,45 @@ def _parse_atom(token: str) -> int | None:
             if tail is not None and 1 <= tail <= 4:
                 return 5 + tail
     return None
+
+
+def _parse_genitive(normalized: str) -> int | None:
+    """Parse genitive construction: [multiplier]-i [100 or 1000].
+
+    Guérin §2.2: multiples of 100/1000 use genitive suffix -i on the multiplier.
+    Examples:
+      ñaari téeméer   = 2×100 = 200  (suffix fused with no hyphen)
+      ñaar-i téeméer  = 2×100 = 200  (hyphenated)
+      juróom-benn-i junni = 6×1000 = 6000
+
+    Handles both the space-separated form (ñaari téeméer where -i is attached to
+    the multiplier word) and the hyphenated form (ñaar-i téeméer).
+    """
+    match = _GENITIVE_RE.match(normalized.strip())
+    if not match:
+        return None
+
+    multiplier_raw = match.group(1).strip()
+    unit_text = match.group(2).lower()
+
+    # multiplier_raw may have trailing -i stripped by regex; just parse as-is
+    multiplier_val = _parse_inner(multiplier_raw)
+    if multiplier_val is None or multiplier_val == 0:
+        return None
+
+    if unit_text in MULTIPLIERS:
+        return multiplier_val * MULTIPLIERS[unit_text]
+    return None
+
+
+def _parse_inner(text: str) -> int | None:
+    """Parse a normalized Wolof numeral string without genitive/ordinal checks.
+
+    Used internally by _parse_genitive to avoid re-entering the full parse_number
+    path (which has loanword checks, etc.).
+    """
+    tokens = _tokenize(text)
+    return _parse_tokens(tokens)
 
 
 def _parse_tokens(tokens: list[str]) -> int | None:
@@ -111,10 +181,12 @@ def _parse_tokens(tokens: list[str]) -> int | None:
         if pending is None:
             pending = val
         else:
-            # Two atoms in sequence. If current is a pure multiplier (fukk/téeméer/junni),
-            # multiply pending by it. Otherwise, treat as implicit add (shouldn't happen
-            # in well-formed Wolof, but handle gracefully).
-            if tok in MULTIPLIERS or val in MULTIPLIERS.values() and val > 1:
+            # Two atoms in sequence. If current is a magnitude-scale multiplier
+            # (fukk/téeméer/junni or milyon-tier), multiply pending by it.
+            # Otherwise, treat as implicit add (shouldn't happen in well-formed Wolof).
+            if tok in MULTIPLIERS or tok in MILLIONS or (
+                val in MULTIPLIERS.values() or val in MILLIONS.values()
+            ) and val > 1:
                 pending = pending * val
             else:
                 # implicit addition
@@ -130,11 +202,13 @@ def _parse_tokens(tokens: list[str]) -> int | None:
 def parse_number(text: str) -> ParseResult:
     """Parse a Wolof cardinal numeral string.
 
-    Returns ParseResult with value always populated. Confidence=1.0 when
-    exactly one interpretation is possible from the input text.
+    Based on Guérin (2021) numeral system. Returns ParseResult with value
+    always populated. Confidence=1.0 when exactly one interpretation is
+    possible from the input text.
 
     Raises:
-        UnsupportedNumeralForm: input is an ordinal, fraction, or known loanword.
+        UnsupportedNumeralForm: input is an ordinal, fraction, or known loanword
+            (currently only bare 'alfu'/'alfii'; milyon/alfunni are accepted).
     """
     if not text or not text.strip():
         raise UnsupportedNumeralForm(kind="ordinal", raw_input=text)
@@ -161,6 +235,18 @@ def parse_number(text: str) -> ParseResult:
             raise UnsupportedNumeralForm(kind="ordinal", raw_input=raw)
 
     normalized = normalize(text)
+
+    # Genitive construction: try BEFORE tokenization (handles fused -i suffix)
+    # Applied on normalized form so aliases are already resolved.
+    gen_value = _parse_genitive(normalized)
+    if gen_value is not None:
+        return ParseResult(
+            value=gen_value,
+            confidence=1.0,
+            alternatives=[],
+            raw_input=raw,
+        )
+
     tokens = _tokenize(normalized)
     value = _parse_tokens(tokens)
 

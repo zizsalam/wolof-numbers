@@ -6,8 +6,6 @@ transcript string and return (start, end, matched_text, ParseResult) tuples.
 
 from __future__ import annotations
 
-import pytest
-
 from wolof_numbers import extract_amounts
 from wolof_numbers.models import ScannerHit
 
