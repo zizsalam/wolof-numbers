@@ -31,6 +31,3 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["wolof_numbers"]
-
-[tool.hatch.build.targets.wheel.force-include]
-"wolof_numbers/data" = "wolof_numbers/data"
