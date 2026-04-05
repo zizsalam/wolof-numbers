@@ -1,0 +1,296 @@
+# Canonical linguistic coverage fixtures
+# Source: Guérin, M. (2021). Système de numération en wolof.
+#         Faits de Langues, 51(2), 121-144.
+#         https://shs.hal.science/halshs-03207241v1/document
+#
+# Covers: special tens (fanweer/nit), millions (alfunni/milyon/tamndareet),
+# genitive construction (X-i téeméer / X-i junni), commerce (dërëm),
+# and dialectal variants (yaar/yett per Kobès 1869).
+#
+# Format: these fixtures are consumed by test_canonical_coverage.py.
+# type field: "number" | "currency"
+# For currency fixtures: expected_currency and expected_amount are used.
+# currency fixtures pass text to parse_currency_amount().
+
+# ─── SPECIAL TENS ────────────────────────────────────────────────────────────
+
+- id: fanweer-30
+  type: number
+  input: "fanweer"
+  expected_value: 30
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "dominant Senegalese form; means 'jour-lune' (lunar month)"
+  skip: null
+
+- id: fanwer-alias-30
+  type: number
+  input: "fanwer"
+  expected_value: 30
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "variant spelling without double-e"
+  skip: null
+
+- id: nit-20
+  type: number
+  input: "nit"
+  expected_value: 20
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "archaic form meaning 'individu'; still used by some speakers (Guérin §2.2)"
+  skip: null
+
+- id: fanweer-ak-benn-31
+  type: number
+  input: "fanweer ak benn"
+  expected_value: 31
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "fanweer(30) + ak + benn(1) = 31"
+  skip: null
+
+- id: nit-ak-fukk-30
+  type: number
+  input: "nit ak fukk"
+  expected_value: 30
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "nit(20) + ak + fukk(10) = 30 — compositional sanity check"
+  skip: null
+
+# ─── MILLIONS — NATURALIZED LOANWORDS (Guérin 2021) ─────────────────────────
+
+- id: milyon-1M
+  type: number
+  input: "milyon"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "fully-naturalized French loanword per Guérin; NOT a rejected form"
+  skip: null
+
+- id: milyong-1M
+  type: number
+  input: "milyoŋ"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "canonical Wolof orthography with velar nasal"
+  skip: null
+
+- id: alfunni-1M
+  type: number
+  input: "alfunni"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "from Arabic alf (1000) × junni (1000); naturalized in Wolof per Guérin"
+  skip: null
+
+- id: alfun-1M
+  type: number
+  input: "alfun"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "variant of alfunni"
+  skip: null
+
+- id: tamndareet-1M
+  type: number
+  input: "tamndareet"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "archaic Wolof form for 1,000,000"
+  skip: null
+
+- id: naar-milyon-2M
+  type: number
+  input: "ñaar milyon"
+  expected_value: 2000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "milyon as multiplier: ñaar × 1,000,000"
+  skip: null
+
+# ─── GENITIVE CONSTRUCTION: X-i téeméer / X-i junni ─────────────────────────
+# Guérin 2021 §2.2: multiples of 100 and 1000 use genitive suffix -i
+
+- id: naari-teemeer-200
+  type: number
+  input: "ñaari téeméer"
+  expected_value: 200
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "ñaar-i téeméer: genitive 2×100=200 (suffix fused with multiplier)"
+  skip: null
+
+- id: netti-teemeer-300
+  type: number
+  input: "ñetti téeméer"
+  expected_value: 300
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "ñett-i téeméer = 3×100"
+  skip: null
+
+- id: juurom-i-teemeer-500
+  type: number
+  input: "juróom-i téeméer"
+  expected_value: 500
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "juróom-i téeméer = 5×100; hyphenated genitive"
+  skip: null
+
+- id: naari-junni-2000
+  type: number
+  input: "ñaari junni"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "ñaar-i junni = 2×1000"
+  skip: null
+
+- id: juurom-benn-i-junni-6000
+  type: number
+  input: "juróom-benn-i junni"
+  expected_value: 6000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "juróom-benn-i junni = 6×1000 (Guérin §2.2 canonical example)"
+  skip: null
+
+- id: naar-hyphen-i-teemeer-200
+  type: number
+  input: "ñaar-i téeméer"
+  expected_value: 200
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "hyphenated form ñaar-i téeméer = 200"
+  skip: null
+
+- id: fukk-i-teemeer-1000
+  type: number
+  input: "fukk-i téeméer"
+  expected_value: 1000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "fukk-i téeméer = 10×100 = 1000"
+  skip: null
+
+# ─── DIALECTAL VARIANTS (Kobès 1869) ─────────────────────────────────────────
+
+- id: yaar-dialectal-2
+  type: number
+  input: "yaar"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "dialectal variant of ñaar = 2; Kobès 1869"
+  skip: null
+
+- id: yett-dialectal-3
+  type: number
+  input: "yett"
+  expected_value: 3
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "dialectal variant of ñett = 3; Kobès 1869"
+  skip: null
+
+# ─── CURRENCY: dërëm = 5 CFA francs ─────────────────────────────────────────
+
+- id: juurom-derem-25xof
+  type: currency
+  input: "juróom dërëm"
+  expected_amount: 25
+  expected_currency: "XOF"
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "5 dërëm × 5 = 25 XOF"
+  skip: null
+
+- id: benn-derem-5xof
+  type: currency
+  input: "benn dërëm"
+  expected_amount: 5
+  expected_currency: "XOF"
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "1 dërëm × 5 = 5 XOF"
+  skip: null
+
+- id: naar-teemeer-derem-1000xof
+  type: currency
+  input: "ñaar téeméer dërëm"
+  expected_amount: 1000
+  expected_currency: "XOF"
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "200 dërëm × 5 = 1000 XOF"
+  skip: null
+
+- id: fukk-derem-50xof
+  type: currency
+  input: "fukk dërëm"
+  expected_amount: 50
+  expected_currency: "XOF"
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "10 dërëm × 5 = 50 XOF"
+  skip: null
+
+- id: derem-without-diacritic-25xof
+  type: currency
+  input: "juroom derem"
+  expected_amount: 25
+  expected_currency: "XOF"
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "derem variant (no diacritics) — ASR dropout resilience"
+  skip: null
+
+# ─── CURRENCY: xaalis (generic money) ────────────────────────────────────────
+
+- id: naar-junni-xaalis-2000xof
+  type: currency
+  input: "ñaar junni xaalis"
+  expected_amount: 2000
+  expected_currency: "XOF"
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "xaalis = generic 'money/cash'; treated as XOF in WAEMU context"
+  skip: null
+
+- id: juurom-teemeer-xaalis-500xof
+  type: currency
+  input: "juróom téeméer xaalis"
+  expected_amount: 500
+  expected_currency: "XOF"
+  expected_confidence_gte: 1.0
+  expected_error: null
+  notes: "xaalis strips like other currency aliases"
+  skip: null
+
+# ─── loanword guard: alfu/alfii STILL rejected ────────────────────────────────
+
+- id: alfu-still-rejected
+  type: number
+  input: "alfu"
+  expected_value: null
+  expected_confidence_gte: 0.0
+  expected_error: "UnsupportedNumeralForm"
+  notes: "alfu NOT in Guérin 2021 coverage; remains rejected"
+  skip: null
+
+- id: alfii-still-rejected
+  type: number
+  input: "alfii"
+  expected_value: null
+  expected_confidence_gte: 0.0
+  expected_error: "UnsupportedNumeralForm"
+  notes: "alfii NOT in Guérin 2021 coverage; remains rejected"
+  skip: null

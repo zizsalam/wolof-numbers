@@ -246,6 +246,9 @@
   skip: null
 
 - id: alfu-arabic-loanword
+  # NOTE: alfu (bare Arabic alf) remains rejected — not in Guérin 2021 coverage.
+  # CONTRAST: alfunni / alfun are naturalized Wolof (Arabic alf × junni compound)
+  # and ARE accepted since plan 02-06. See tests/fixtures/canonical_coverage.yaml.
   input: "alfu"
   expected_value: null
   expected_confidence_gte: 0.0
