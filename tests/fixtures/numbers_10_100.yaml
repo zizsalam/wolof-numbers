@@ -1,0 +1,371 @@
+# Fixture: numbers 10–100 (tens: fukk-ak pattern + ones-fukk pattern)
+# Source: jangawolof.org + Guérin 2021
+
+- id: fukk-10
+  input: "fukk"
+  expected_value: 10
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-benn-11
+  input: "fukk ak benn"
+  expected_value: 11
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-naar-12
+  input: "fukk ak naar"
+  expected_value: 12
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-nyett-13
+  input: "fukk ak nyett"
+  expected_value: 13
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-neent-14
+  input: "fukk ak neent"
+  expected_value: 14
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-juroom-15
+  input: "fukk ak juróom"
+  expected_value: 15
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-juroom-benn-16
+  input: "fukk ak juróom-benn"
+  expected_value: 16
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-juroom-naar-17
+  input: "fukk ak juróom-ñaar"
+  expected_value: 17
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-juroom-nett-18
+  input: "fukk ak juróom-ñett"
+  expected_value: 18
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-juroom-neent-19
+  input: "fukk ak juróom-ñeent"
+  expected_value: 19
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-20
+  input: "ñaar-fukk"
+  expected_value: 20
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-space-20
+  input: "ñaar fukk"
+  expected_value: 20
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-ak-benn-21
+  input: "ñaar-fukk ak benn"
+  expected_value: 21
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-ak-naar-22
+  input: "ñaar-fukk ak ñaar"
+  expected_value: 22
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-fukk-30
+  input: "ñett-fukk"
+  expected_value: 30
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-fukk-ak-benn-31
+  input: "ñett-fukk ak benn"
+  expected_value: 31
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-fukk-40
+  input: "ñeent-fukk"
+  expected_value: 40
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-fukk-ak-juroom-45
+  input: "ñeent-fukk ak juróom"
+  expected_value: 45
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-fukk-50
+  input: "juróom-fukk"
+  expected_value: 50
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-fukk-60
+  input: "juróom-benn-fukk"
+  expected_value: 60
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-fukk-ak-benn-61
+  input: "juróom-benn-fukk ak benn"
+  expected_value: 61
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-fukk-70
+  input: "juróom-ñaar-fukk"
+  expected_value: 70
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-fukk-ak-naar-72
+  input: "juróom-ñaar-fukk ak ñaar"
+  expected_value: 72
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-fukk-80
+  input: "juróom-ñett-fukk"
+  expected_value: 80
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-fukk-90
+  input: "juróom-ñeent-fukk"
+  expected_value: 90
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-fukk-ak-juroom-neent-99
+  input: "juróom-ñeent-fukk ak juróom-ñeent"
+  expected_value: 99
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-alias-20
+  input: "naar-fukk"
+  expected_value: 20
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fuk-alias-10
+  input: "fuk"
+  expected_value: 10
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: fuk-ak-benn-alias-11
+  input: "fuk ak benn"
+  expected_value: 11
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fuk-alias-20
+  input: "naar-fuk"
+  expected_value: 20
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: dyuroom-fukk-50
+  input: "dyuroom-fukk"
+  expected_value: 50
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: dyuroom-benn-fukk-60
+  input: "dyuroom-benn-fukk"
+  expected_value: 60
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-fukk-space-30
+  input: "ñett fukk"
+  expected_value: 30
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-fukk-space-40
+  input: "ñeent fukk"
+  expected_value: 40
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-fukk-space-50
+  input: "juróom fukk"
+  expected_value: 50
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-ak-juroom-27
+  input: "ñaar-fukk ak juróom-ñaar"
+  expected_value: 27
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-fukk-ak-neent-34
+  input: "ñett-fukk ak ñeent"
+  expected_value: 34
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-fukk-ak-nett-43
+  input: "ñeent-fukk ak ñett"
+  expected_value: 43
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-fukk-ak-neent-54
+  input: "juróom-fukk ak ñeent"
+  expected_value: 54
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-fukk-ak-juroom-naar-67
+  input: "juróom-benn-fukk ak juróom-ñaar"
+  expected_value: 67
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-fukk-ak-juroom-nett-78
+  input: "juróom-ñaar-fukk ak juróom-ñett"
+  expected_value: 78
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null

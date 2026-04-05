@@ -1,0 +1,282 @@
+# Fixture: numbers 1–10 (ones + juróom compounds)
+# Source: jangawolof.org + Guérin 2021
+# Schema: id, input, expected_value, expected_confidence_gte, expected_error, magnitude_bucket, dialect, skip
+
+- id: benn-1
+  input: "benn"
+  expected_value: 1
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-alias-2
+  input: "naar"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: niar-alias-2
+  input: "niar"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: nyaar-alias-2
+  input: "nyaar"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-2-uppercase
+  input: "NAAR"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: nyett-alias-3
+  input: "nyett"
+  expected_value: 3
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-alias-4
+  input: "neent"
+  expected_value: 4
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juroom-alias-5
+  input: "juroom"
+  expected_value: 5
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: dyuroom-alias-5
+  input: "dyuroom"
+  expected_value: 5
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: yuurom-alias-5
+  input: "yuurom"
+  expected_value: 5
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: nnar-canonical-2
+  input: "ñaar"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: nnett-canonical-3
+  input: "ñett"
+  expected_value: 3
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: nneent-canonical-4
+  input: "ñeent"
+  expected_value: 4
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-canonical-5
+  input: "juróom"
+  expected_value: 5
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-canonical-6
+  input: "juróom-benn"
+  expected_value: 6
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-canonical-7
+  input: "juróom-ñaar"
+  expected_value: 7
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-canonical-8
+  input: "juróom-ñett"
+  expected_value: 8
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-canonical-9
+  input: "juróom-ñeent"
+  expected_value: 9
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-10
+  input: "fukk"
+  expected_value: 10
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juroom-benn-alias-6
+  input: "juroom-benn"
+  expected_value: 6
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: dyuroom-benn-alias-6
+  input: "dyuroom-benn"
+  expected_value: 6
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: dyuroom-naar-alias-7
+  input: "dyuroom-naar"
+  expected_value: 7
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-dyuroom-alias-7
+  input: "naar dyuroom"
+  expected_value: 7
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-alias-8
+  input: "juroom-nett"
+  expected_value: 8
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-alias-9
+  input: "juroom-neent"
+  expected_value: 9
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: ben-alias-1
+  input: "ben"
+  expected_value: 1
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: fuk-alias-10
+  input: "fuk"
+  expected_value: 10
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: ñaaréél-ordinal
+  input: "ñaaréél"
+  expected_value: null
+  expected_confidence_gte: 0.0
+  expected_error: "UnsupportedNumeralForm"
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: genn-ci-ñaar-fraction
+  input: "genn ci ñaar"
+  expected_value: null
+  expected_confidence_gte: 0.0
+  expected_error: "UnsupportedNumeralForm"
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: njar-alias-3
+  input: "njett"
+  expected_value: 3
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: nyeent-alias-4
+  input: "nyeent"
+  expected_value: 4
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null

@@ -1,0 +1,283 @@
+# Fixture: numbers 1,000,000–1,000,000,000 (millions/billions)
+# Source: jangawolof.org + Guérin 2021
+# 1M = junni junni OR téeméer junni x 10 (via juróom-ñeent-fukk junni x téeméer)
+# In Wolof: junni junni = 1,000,000 (thousand thousands)
+
+- id: junni-junni-1M
+  input: "junni junni"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-junni-2M
+  input: "ñaar junni junni"
+  expected_value: 2000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-junni-3M
+  input: "ñett junni junni"
+  expected_value: 3000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-junni-junni-4M
+  input: "ñeent junni junni"
+  expected_value: 4000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-junni-junni-5M
+  input: "juróom junni junni"
+  expected_value: 5000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-junni-junni-6M
+  input: "juróom-benn junni junni"
+  expected_value: 6000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-junni-junni-7M
+  input: "juróom-ñaar junni junni"
+  expected_value: 7000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-junni-junni-8M
+  input: "juróom-ñett junni junni"
+  expected_value: 8000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-junni-junni-9M
+  input: "juróom-ñeent junni junni"
+  expected_value: 9000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-junni-10M
+  input: "fukk junni junni"
+  expected_value: 10000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-junni-junni-20M
+  input: "ñaar-fukk junni junni"
+  expected_value: 20000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-fukk-junni-junni-50M
+  input: "juróom-fukk junni junni"
+  expected_value: 50000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-junni-junni-100M
+  input: "téeméer junni junni"
+  expected_value: 100000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-junni-200M
+  input: "ñaar téeméer junni junni"
+  expected_value: 200000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-junni-junni-500M
+  input: "juróom téeméer junni junni"
+  expected_value: 500000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-teemeer-junni-junni-900M
+  input: "juróom-ñeent téeméer junni junni"
+  expected_value: 900000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: junni-junni-junni-1B
+  input: "junni junni junni"
+  expected_value: 1000000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: junni-junni-ak-naar-junni-1002000
+  input: "junni junni ak ñaar junni"
+  expected_value: 1002000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-junni-ak-naar-teemeer-junni-2200000
+  input: "ñaar junni junni ak ñaar téeméer junni"
+  expected_value: 2200000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-junni-ak-nett-teemeer-junni-3300000
+  input: "ñett junni junni ak ñett téeméer junni"
+  expected_value: 3300000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-junni-ak-fukk-junni-10010000
+  input: "fukk junni junni ak fukk junni"
+  expected_value: 10010000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-junni-ak-naar-teemeer-junni-ak-naar-junni-222202000
+  input: "ñaar téeméer junni junni ak ñaar téeméer junni ak ñaar junni"
+  expected_value: 200202000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-junni-junni-9M-alias
+  input: "juroom-neent junni junni"
+  expected_value: 9000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: junni-junni-ak-teemeer-junni-1100000
+  input: "junni junni ak téeméer junni"
+  expected_value: 1100000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-junni-ak-benn-junni-2001000
+  input: "ñaar junni junni ak benn junni"
+  expected_value: 2001000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-junni-ak-naar-junni-ak-naar-teemeer-ak-naar-2002202
+  input: "ñaar junni junni ak ñaar junni ak ñaar téeméer ak ñaar"
+  expected_value: 2002202
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-junni-ak-nett-junni-ak-nett-teemeer-ak-nett-fukk-ak-nett-3003333
+  input: "ñett junni junni ak ñett junni ak ñett téeméer ak ñett-fukk ak ñett"
+  expected_value: 3003333
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-junni-ak-juurom-teemeer-junni-10500000
+  input: "fukk junni junni ak juróom téeméer junni"
+  expected_value: 10500000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-junni-ak-naar-fukk-junni-junni-220M
+  input: "ñaar téeméer junni junni ak ñaar-fukk junni junni"
+  expected_value: 220000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-junni-junni-ak-juurom-fukk-junni-junni-550M
+  input: "juróom téeméer junni junni ak juróom-fukk junni junni"
+  expected_value: 550000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: junni-junni-junni-ak-naar-1000002000
+  input: "junni junni junni ak ñaar junni"
+  expected_value: 1000002000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null

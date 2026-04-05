@@ -1,0 +1,16 @@
+# Canonical Wolof cardinal lexicon — source: jangawolof.org + Guérin 2021
+ones:
+  benn: 1
+  ñaar: 2
+  ñett: 3
+  ñeent: 4
+  juróom: 5
+  juróom-benn: 6
+  juróom-ñaar: 7
+  juróom-ñett: 8
+  juróom-ñeent: 9
+multipliers:
+  fukk: 10
+  téeméer: 100
+  junni: 1000
+connector: ak  # "and" — additive connector between magnitude tiers

@@ -1,0 +1,117 @@
+# Orthographic alias table for Wolof numerals
+# Source: Guérin 2021 regional variation + common ASR dropout patterns
+# Format: canonical_form: [variant1, variant2, ...]
+# Maintained by linguists — no Python required
+
+# Ones
+benn:
+  - ben
+  - bën
+  - benne
+
+ñaar:
+  - naar
+  - niar
+  - nyaar
+  - ñar
+  - naar
+  - naare
+
+ñett:
+  - nett
+  - nyett
+  - njett
+  - net
+
+ñeent:
+  - neent
+  - nyeent
+  - njent
+  - nient
+  - neente
+
+juróom:
+  - juroom
+  - dyuroom
+  - yuurom
+  - jurom
+  - jurôm
+  - juurom
+  - dyurôm
+  - djurom
+  - djuroom
+
+juróom-benn:
+  - juroom-benn
+  - dyuroom-benn
+  - jurom-benn
+  - jurôm-benn
+  - juurom-benn
+
+juróom-ñaar:
+  - juroom-naar
+  - dyuroom-naar
+  - jurom-naar
+  - jurôm-naar
+  - juroom-ñaar
+  - dyuroom-ñaar
+
+juróom-ñett:
+  - juroom-nett
+  - dyuroom-nett
+  - jurom-nett
+  - jurôm-nett
+  - juroom-ñett
+
+juróom-ñeent:
+  - juroom-neent
+  - dyuroom-neent
+  - jurom-neent
+  - jurôm-neent
+  - juroom-ñeent
+
+# Multipliers
+fukk:
+  - fuk
+  - fuck
+  - fouk
+
+téeméer:
+  - teemeer
+  - temeer
+  - teemer
+  - tëmeer
+  - tëméer
+  - temere
+  - teemere
+
+junni:
+  - juni
+  - djunni
+  - djuni
+  - jounni
+  - jouni
+  - jünni
+  - mille
+
+# Connector
+ak:
+  - ag
+  - àk
+  - àg
+
+# Compound ones variants (space-separated forms of hyphenated)
+# These allow "juroom benn" as well as "juróom-benn"
+
+# Regional variants (Lebu dialect)
+# Lebu cluster tends to drop initial consonants or alter vowel length
+# juróom appears as "yuurom" in some Lebu speech
+
+# Northern Wolof cluster
+# Saloum-Saloum variants include "niar" for ñaar
+
+# ASR dropout patterns — common substitutions from Google STT
+# on Wolof audio:
+# ñ → n (most common)
+# ó → o (diacritic loss)
+# é → e (diacritic loss)

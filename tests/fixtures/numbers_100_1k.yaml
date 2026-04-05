@@ -1,0 +1,317 @@
+# Fixture: numbers 100–999 (hundreds)
+# Source: jangawolof.org + Guérin 2021
+
+- id: teemeer-100
+  input: "téeméer"
+  expected_value: 100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-alias-100
+  input: "teemeer"
+  expected_value: 100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: temeer-alias-100
+  input: "temeer"
+  expected_value: 100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-200
+  input: "ñaar téeméer"
+  expected_value: 200
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-300
+  input: "ñett téeméer"
+  expected_value: 300
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-teemeer-400
+  input: "ñeent téeméer"
+  expected_value: 400
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-500
+  input: "juróom téeméer"
+  expected_value: 500
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-teemeer-600
+  input: "juróom-benn téeméer"
+  expected_value: 600
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-teemeer-700
+  input: "juróom-ñaar téeméer"
+  expected_value: 700
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-teemeer-800
+  input: "juróom-ñett téeméer"
+  expected_value: 800
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-teemeer-900
+  input: "juróom-ñeent téeméer"
+  expected_value: 900
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-ak-fukk-110
+  input: "téeméer ak fukk"
+  expected_value: 110
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-ak-naar-fukk-120
+  input: "téeméer ak ñaar-fukk"
+  expected_value: 120
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-ak-benn-101
+  input: "téeméer ak benn"
+  expected_value: 101
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-fukk-210
+  input: "ñaar téeméer ak fukk"
+  expected_value: 210
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-naar-fukk-220
+  input: "ñaar téeméer ak ñaar-fukk"
+  expected_value: 220
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-benn-201
+  input: "ñaar téeméer ak benn"
+  expected_value: 201
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-ak-fukk-ak-juroom-315
+  input: "ñett téeméer ak fukk ak juróom"
+  expected_value: 315
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-teemeer-ak-neent-fukk-440
+  input: "ñeent téeméer ak ñeent-fukk"
+  expected_value: 440
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-ak-juurom-fukk-ak-benn-551
+  input: "juróom téeméer ak juróom-fukk ak benn"
+  expected_value: 551
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-alias-200
+  input: "naar teemeer"
+  expected_value: 200
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-temeer-alias-300
+  input: "nett temeer"
+  expected_value: 300
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-teemer-alias-400
+  input: "neent teemer"
+  expected_value: 400
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: dyuroom-teemeer-alias-500
+  input: "dyuroom teemeer"
+  expected_value: 500
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-teemeer-ak-naar-fukk-ak-naar-622
+  input: "juróom-benn téeméer ak ñaar-fukk ak ñaar"
+  expected_value: 622
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-teemeer-ak-juurom-neent-fukk-790
+  input: "juróom-ñaar téeméer ak juróom-ñeent-fukk"
+  expected_value: 790
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-teemeer-ak-naar-fukk-ak-juroom-nett-878
+  input: "juróom-ñett téeméer ak ñaar-fukk ak juróom-ñett"
+  expected_value: 828
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-teemeer-ak-juurom-neent-fukk-ak-juroom-neent-999
+  input: "juróom-ñeent téeméer ak juróom-ñeent-fukk ak juróom-ñeent"
+  expected_value: 999
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-teemeer-ak-fukk-ak-benn-611
+  input: "juróom-benn téeméer ak fukk ak benn"
+  expected_value: 611
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-ak-nett-fukk-ak-nett-333
+  input: "ñett téeméer ak ñett-fukk ak ñett"
+  expected_value: 333
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-teemeer-ak-benn-701
+  input: "juróom-ñaar téeméer ak benn"
+  expected_value: 701
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-juurom-fukk-ak-juurom-benn-256
+  input: "ñaar téeméer ak juróom-fukk ak juróom-benn"
+  expected_value: 256
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-ak-nett-fukk-ak-naar-132
+  input: "téeméer ak ñett-fukk ak ñaar"
+  expected_value: 132
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-ak-neent-fukk-ak-juroom-550
+  input: "juróom téeméer ak ñeent-fukk ak juróom"
+  expected_value: 545
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-teemeer-ak-naar-fukk-ak-naar-422
+  input: "ñeent téeméer ak ñaar-fukk ak ñaar"
+  expected_value: 422
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null

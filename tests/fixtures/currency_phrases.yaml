@@ -1,0 +1,885 @@
+# Fixture: currency phrases (XOF)
+# All currency phrases return currency="XOF"
+# Schema: id, input, expected_value, expected_confidence_gte, expected_error, magnitude_bucket, dialect, skip
+
+- id: naar-junni-franc-cfa-2000
+  input: "ñaar junni franc CFA"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-fcfa-2000
+  input: "ñaar junni fcfa"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-cfa-2000
+  input: "ñaar junni cfa"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-xof-2000
+  input: "ñaar junni xof"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-mille-francs-2000
+  input: "ñaar mille francs"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: naar-mille-franc-cfa-2000
+  input: "ñaar mille franc CFA"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: benn-franc-cfa-1
+  input: "benn franc CFA"
+  expected_value: 1
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fcfa-2
+  input: "ñaar fcfa"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-cfa-10
+  input: "fukk cfa"
+  expected_value: 10
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-franc-100
+  input: "téeméer franc"
+  expected_value: 100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-francs-100
+  input: "téeméer francs"
+  expected_value: 100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-franc-cfa-200
+  input: "ñaar téeméer franc CFA"
+  expected_value: 200
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-fcfa-300
+  input: "ñett téeméer fcfa"
+  expected_value: 300
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-cfa-500
+  input: "juróom téeméer cfa"
+  expected_value: 500
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: junni-franc-1000
+  input: "junni franc"
+  expected_value: 1000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-franc-cfa-3000
+  input: "ñett junni franc CFA"
+  expected_value: 3000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-francs-10000
+  input: "fukk junni francs"
+  expected_value: 10000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-junni-fcfa-100000
+  input: "téeméer junni fcfa"
+  expected_value: 100000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: junni-junni-franc-cfa-1M
+  input: "junni junni franc CFA"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-francs-cfa-uppercase
+  input: "ÑAAR JUNNI FRANCS CFA"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-mille-alias-2000
+  input: "naar mille"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: dyuroom-mille-5000
+  input: "dyuroom mille"
+  expected_value: 5000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: benn-cfa-1-lower
+  input: "benn CFA"
+  expected_value: 1
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-xof-2
+  input: "ñaar XOF"
+  expected_value: 2
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-fcfa-5
+  input: "juróom fcfa"
+  expected_value: 5
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-ak-benn-franc-cfa-11
+  input: "fukk ak benn franc CFA"
+  expected_value: 11
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-franc-cfa-20
+  input: "ñaar-fukk franc CFA"
+  expected_value: 20
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-fukk-francs-60
+  input: "juróom-benn-fukk francs"
+  expected_value: 60
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-fukk-fcfa-90
+  input: "juróom-ñeent-fukk fcfa"
+  expected_value: 90
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-ak-fukk-cfa-110
+  input: "téeméer ak fukk cfa"
+  expected_value: 110
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-naar-fukk-cfa-220
+  input: "ñaar téeméer ak ñaar-fukk cfa"
+  expected_value: 220
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-ak-fukk-ak-juroom-315-franc
+  input: "ñett téeméer ak fukk ak juróom franc"
+  expected_value: 315
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-ak-fukk-cfa-2010
+  input: "ñaar junni ak fukk cfa"
+  expected_value: 2010
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-ak-nett-teemeer-cfa-3300
+  input: "ñett junni ak ñett téeméer cfa"
+  expected_value: 3300
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-ak-juurom-teemeer-fcfa-10500
+  input: "fukk junni ak juróom téeméer fcfa"
+  expected_value: 10500
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-junni-fcfa-20000
+  input: "ñaar-fukk junni fcfa"
+  expected_value: 20000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-junni-xof-500000
+  input: "juróom téeméer junni xof"
+  expected_value: 500000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-junni-francs-cfa-100000
+  input: "téeméer junni francs CFA"
+  expected_value: 100000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-franc-200000
+  input: "ñaar téeméer junni franc"
+  expected_value: 200000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: junni-junni-fcfa-1M
+  input: "junni junni fcfa"
+  expected_value: 1000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-junni-xof-2M
+  input: "ñaar junni junni xof"
+  expected_value: 2000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-junni-cfa-10M
+  input: "fukk junni junni cfa"
+  expected_value: 10000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-mille-francs-cfa-2000-codeswitch
+  input: "naar mille francs CFA"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: nett-mille-franc-3000
+  input: "nett mille franc"
+  expected_value: 3000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: dyuroom-benn-mille-6000
+  input: "dyuroom-benn mille"
+  expected_value: 6000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: naar-fukk-mille-20000
+  input: "naar-fukk mille"
+  expected_value: 20000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: nett-teemeer-ak-naar-fukk-fcfa-320
+  input: "ñett téeméer ak ñaar-fukk fcfa"
+  expected_value: 320
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-ak-neent-fukk-cfa-540
+  input: "juróom téeméer ak ñeent-fukk cfa"
+  expected_value: 540
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-teemeer-ak-naar-benn-fcfa-421
+  input: "ñeent téeméer ak ñaar-fukk ak benn fcfa"
+  expected_value: 421
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-junni-ak-teemeer-fcfa-5100
+  input: "juróom junni ak téeméer fcfa"
+  expected_value: 5100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-ak-naar-teemeer-ak-naar-fcfa-2202
+  input: "ñaar junni ak ñaar téeméer ak ñaar fcfa"
+  expected_value: 2202
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-ak-fukk-ak-benn-franc-cfa-3011
+  input: "ñett junni ak fukk ak benn franc CFA"
+  expected_value: 3011
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-ak-nett-teemeer-xof-10300
+  input: "fukk junni ak ñett téeméer xof"
+  expected_value: 10300
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-junni-ak-naar-junni-22000
+  input: "ñaar-fukk junni ak ñaar junni"
+  expected_value: 22000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-ak-naar-junni-202000-cfa
+  input: "ñaar téeméer junni ak ñaar junni cfa"
+  expected_value: 202000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-ak-fukk-junni-210000-franc
+  input: "ñaar téeméer junni ak fukk junni franc"
+  expected_value: 210000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-junni-ak-teemeer-300100-fcfa
+  input: "ñett téeméer junni ak téeméer fcfa"
+  expected_value: 300100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-teemeer-junni-xof-700000
+  input: "juróom-ñaar téeméer junni xof"
+  expected_value: 700000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-junni-franc-2M
+  input: "ñaar junni junni franc"
+  expected_value: 2000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: fukk-junni-junni-francs-cfa-10M
+  input: "fukk junni junni francs CFA"
+  expected_value: 10000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-junni-fcfa-200M
+  input: "ñaar téeméer junni junni fcfa"
+  expected_value: 200000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-franc-6
+  input: "juróom-benn franc"
+  expected_value: 6
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-cfa-7
+  input: "juróom-ñaar cfa"
+  expected_value: 7
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-francs-8
+  input: "juróom-ñett francs"
+  expected_value: 8
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-xof-9
+  input: "juróom-ñeent xof"
+  expected_value: 9
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1_10"
+  dialect: "wolof"
+  skip: null
+
+- id: nnett-fukk-fcfa-30
+  input: "ñett-fukk fcfa"
+  expected_value: 30
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: nnaar-fukk-ak-naar-cfa-22
+  input: "ñaar-fukk ak ñaar cfa"
+  expected_value: 22
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-fukk-fcfa-50
+  input: "juróom-fukk fcfa"
+  expected_value: 50
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-fukk-cfa-70
+  input: "juróom-ñaar-fukk cfa"
+  expected_value: 70
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-fukk-xof-80
+  input: "juróom-ñett-fukk xof"
+  expected_value: 80
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-fukk-francs-cfa-90
+  input: "juróom-ñeent-fukk francs CFA"
+  expected_value: 90
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "10_100"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-ak-naar-teemeer-ak-naar-fukk-cfa-2220
+  input: "ñaar junni ak ñaar téeméer ak ñaar-fukk cfa"
+  expected_value: 2220
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-ak-fukk-fcfa-3010
+  input: "ñett junni ak fukk fcfa"
+  expected_value: 3010
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-junni-ak-neent-fukk-cfa-4040
+  input: "ñeent junni ak ñeent-fukk cfa"
+  expected_value: 4040
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-fukk-junni-ak-naar-teemeer-xof-20200
+  input: "ñaar-fukk junni ak ñaar téeméer xof"
+  expected_value: 20200
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-junni-ak-teemeer-fcfa-100100
+  input: "téeméer junni ak téeméer fcfa"
+  expected_value: 100100
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-junni-ak-naar-teemeer-ak-naar-cfa-200202
+  input: "ñaar téeméer junni ak ñaar téeméer ak ñaar cfa"
+  expected_value: 200202
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-junni-ak-nett-teemeer-ak-nett-francs-300303
+  input: "ñett téeméer junni ak ñett téeméer ak ñett francs"
+  expected_value: 300303
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-teemeer-junni-ak-benn-800001-xof
+  input: "juróom-ñett téeméer junni ak benn xof"
+  expected_value: 800001
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100k_1M"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-junni-junni-ak-nett-teemeer-junni-cfa-3300000
+  input: "ñett junni junni ak ñett téeméer junni cfa"
+  expected_value: 3300000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-teemeer-junni-junni-francs-500M
+  input: "juróom téeméer junni junni francs"
+  expected_value: 500000000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1M_1B"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-mille-fcfa-2000-codeswitch
+  input: "naar mille fcfa"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: juurom-benn-mille-cfa-6000
+  input: "juroom-benn mille cfa"
+  expected_value: 6000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: fukk-mille-franc-cfa-10000
+  input: "fukk mille franc CFA"
+  expected_value: 10000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: nett-fukk-mille-30000-codeswitch
+  input: "nett-fukk mille"
+  expected_value: 30000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "code-switched"
+  skip: null
+
+- id: naar-junni-ak-benn-francs-2001
+  input: "ñaar junni ak benn francs"
+  expected_value: 2001
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-junni-ak-juurom-teemeer-cfa-9500
+  input: "juróom-ñeent junni ak juróom téeméer cfa"
+  expected_value: 9500
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-junni-francs-uppercase-2000
+  input: "ñaar junni FRANCS CFA"
+  expected_value: 2000
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "1k_100k"
+  dialect: "wolof"
+  skip: null
+
+- id: teemeer-ak-naar-fukk-fcfa-120
+  input: "téeméer ak ñaar-fukk fcfa"
+  expected_value: 120
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-fukk-fcfa-210
+  input: "ñaar téeméer ak fukk fcfa"
+  expected_value: 210
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: nett-teemeer-ak-naar-fukk-ak-benn-cfa-321
+  input: "ñett téeméer ak ñaar-fukk ak benn cfa"
+  expected_value: 321
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: neent-teemeer-ak-neent-fukk-ak-neent-cfa-449
+  input: "ñeent téeméer ak ñeent-fukk ak ñeent cfa"
+  expected_value: 449
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-benn-teemeer-ak-benn-fcfa-601
+  input: "juróom-benn téeméer ak benn fcfa"
+  expected_value: 601
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-naar-teemeer-ak-naar-fukk-cfa-720
+  input: "juróom-ñaar téeméer ak ñaar-fukk cfa"
+  expected_value: 720
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-nett-teemeer-fcfa-800
+  input: "juróom-ñett téeméer fcfa"
+  expected_value: 800
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: juurom-neent-teemeer-ak-juurom-neent-fukk-ak-juurom-neent-cfa-999
+  input: "juróom-ñeent téeméer ak juróom-ñeent-fukk ak juróom-ñeent cfa"
+  expected_value: 999
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-naar-francs-202
+  input: "ñaar téeméer ak ñaar francs"
+  expected_value: 202
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
+
+- id: naar-teemeer-ak-naar-fukk-ak-naar-xof-222
+  input: "ñaar téeméer ak ñaar-fukk ak ñaar xof"
+  expected_value: 222
+  expected_confidence_gte: 1.0
+  expected_error: null
+  magnitude_bucket: "100_1k"
+  dialect: "wolof"
+  skip: null
