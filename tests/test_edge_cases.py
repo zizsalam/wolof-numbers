@@ -1,5 +1,5 @@
 import pytest
-from wolof_numbers import parse_number, UnsupportedNumeralForm
+from wolof_numbers import UnsupportedNumeralForm, parse_number
 
 
 def test_ordinal_raises() -> None:

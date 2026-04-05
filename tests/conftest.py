@@ -1,4 +1,5 @@
 from pathlib import Path
+
 import yaml
 
 FIXTURES_DIR = Path(__file__).parent / "fixtures"

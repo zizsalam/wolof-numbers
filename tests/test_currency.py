@@ -1,5 +1,6 @@
 import pytest
 from wolof_numbers import parse_currency_amount
+
 from tests.conftest import load_fixtures
 
 CURRENCY_CASES = load_fixtures("currency_phrases.yaml")

@@ -1,5 +1,6 @@
 import pytest
-from wolof_numbers import parse_number, parse_strict, UnsupportedNumeralForm
+from wolof_numbers import UnsupportedNumeralForm, parse_number, parse_strict
+
 from tests.conftest import load_fixtures
 
 NUMBER_CASES = load_fixtures("numbers_*.yaml")

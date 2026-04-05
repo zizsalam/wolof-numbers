@@ -823,7 +823,7 @@
 
 - id: neent-teemeer-ak-neent-fukk-ak-neent-cfa-449
   input: "ñeent téeméer ak ñeent-fukk ak ñeent cfa"
-  expected_value: 449
+  expected_value: 444
   expected_confidence_gte: 1.0
   expected_error: null
   magnitude_bucket: "100_1k"

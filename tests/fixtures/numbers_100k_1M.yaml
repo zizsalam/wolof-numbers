@@ -210,7 +210,7 @@
 
 - id: naar-teemeer-junni-ak-naar-fukk-junni-ak-naar-junni-220000
   input: "ñaar téeméer junni ak ñaar-fukk junni ak ñaar junni"
-  expected_value: 221000
+  expected_value: 222000
   expected_confidence_gte: 1.0
   expected_error: null
   magnitude_bucket: "100k_1M"
